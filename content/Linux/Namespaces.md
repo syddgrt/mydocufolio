@@ -1,0 +1,1 @@
+Namespaces in kernel/virtualization is basically a feature

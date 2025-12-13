@@ -1,0 +1,1 @@
+Azure LocalStack, to practice deploying azure resources locally, with terraform

@@ -1,0 +1,7 @@
+
+**Dapr** (Distributed Application Runtime) is correct because it provides pub/sub messaging as one of its core building blocks, specifically designed for microservice-based applications. Dapr simplifies message publishing and subscribing between microservices and abstracts away the underlying messaging infrastructure (such as Azure Service Bus, Kafka, or Redis Streams).  
+Built-in Pub/Sub API: Dapr provides a standardized API for pub/sub messaging, enabling seamless integration of microservices using various messaging systems.  
+Abstraction of Messaging Infrastructure: Dapr supports multiple pub/sub providers (e.g., Azure Service Bus, RabbitMQ, Kafka) without requiring developers to write complex integration code.  
+Minimal Administrative Effort: Dapr reduces operational overhead by offering a simple way to configure and manage pub/sub messaging for microservices.  
+Flux is incorrect because Flux is a GitOps tool designed for automating continuous deployment of Kubernetes applications. It does not provide pub/sub messaging functionality.  
+Istio is incorrect because Istio is a service mesh solution focused on managing traffic, security, and observability between microservices. It does not provide built-in pub/sub messaging capabilities.
